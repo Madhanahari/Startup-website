@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Gemstone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">Gemstone</div>
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    <nav id="navMenu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a class="active" href="contact.html">Contact</a>
+        <button class="dark-toggle" onclick="toggleDark()">🌙</button>
+    </nav>
+</header>
+
+<section class="page-section fade-in">
+    <h1>Contact Us</h1>
+
+    <form class="contact-form" onsubmit="return validateForm()">
+        <input type="text" id="name" placeholder="Your Name">
+        <input type="email" id="email" placeholder="Email Address">
+        <input type="text" id="phone" placeholder="Phone Number">
+        <textarea id="message" placeholder="Message"></textarea>
+        <button type="submit" class="btn">Submit</button>
+    </form>
+
+    <p id="formStatus"></p>
+</section>
+
+<footer>
+    <p>© 2025 Gemstone.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,187 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+body {
+    background: #ffffff;
+    color: #222;
+    transition: 0.3s ease;
+}
+
+/* DARK MODE */
+.dark-mode {
+    background: #121212;
+    color: white;
+}
+
+/* HEADER */
+header {
+    width: 100%;
+    padding: 18px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: #0347ff;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #222;
+    font-weight: 500;
+}
+
+nav a.active {
+    color: #0347ff;
+}
+
+.dark-toggle {
+    padding: 6px 12px;
+    border: none;
+    background: #0347ff;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* MOBILE MENU */
+.menu-btn {
+    display: none;
+    font-size: 28px;
+    background: none;
+    border: none;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 120px 40px;
+}
+
+.hero-img {
+    margin-top: 20px;
+    width: 350px;
+    border-radius: 10px;
+}
+
+.btn {
+    padding: 12px 25px;
+    background: #0347ff;
+    color: white;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+/* FEATURES */
+.features {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.feature-container {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.feature-box {
+    width: 300px;
+    padding: 25px;
+    background: #eef2ff;
+    border-radius: 12px;
+}
+
+/* TESTIMONIALS */
+.testimonials {
+    padding: 60px 40px;
+    background: #eef2ff;
+    text-align: center;
+}
+
+.testimonial-box {
+    max-width: 600px;
+    background: white;
+    padding: 25px;
+    margin: 20px auto;
+    border-radius: 15px;
+}
+
+/* PAGE SECTIONS */
+.page-section {
+    padding: 80px 40px;
+    text-align: center;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 60%;
+    margin: 10px auto;
+    padding: 12px;
+    border: 1px solid gray;
+    border-radius: 8px;
+    display: block;
+}
+
+.contact-form textarea {
+    height: 120px;
+}
+
+/* Animations */
+.fade-in {
+    animation: fadeIn 1.2s ease;
+}
+
+.slide-up {
+    animation: slideUp 1.2s ease;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+@keyframes slideUp {
+    from {transform: translateY(40px); opacity: 0;}
+    to {transform: translateY(0); opacity: 1;}
+}
+
+/* RESPONSIVE */
+@media(max-width: 768px) {
+    nav {
+        display: none;
+        flex-direction: column;
+        background: white;
+        padding: 20px;
+        width: 100%;
+    }
+
+    nav.show {
+        display: flex;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        width: 90%;
+    }
+}
